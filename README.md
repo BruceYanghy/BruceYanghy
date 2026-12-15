@@ -1,6 +1,8 @@
 # Hi, I’m Bruce Yang 👋  
 [![BruceYanghy on GitRanks: followers rank #11,984 · top 0.5%](https://gitranks.com/badge/user/BruceYanghy/rank.svg?by=followers)](https://gitranks.com/profile/BruceYanghy)
 
+[![BruceYanghy on GitRanks: profile](https://gitranks.com/badge/user/BruceYanghy/profile-card.svg?scheme=violet)](https://gitranks.com/profile/BruceYanghy)
+
 ### Founder & President, AI4Finance Foundation  
 *Data Scientist · Quant · AI Agent Builder*
 ---
